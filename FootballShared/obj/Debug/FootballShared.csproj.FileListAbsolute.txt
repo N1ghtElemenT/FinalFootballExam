@@ -1,0 +1,6 @@
+C:\Users\User\Desktop\Programming\c#\FootballFinalProject\FootballShared\bin\Debug\FootballShared.dll
+C:\Users\User\Desktop\Programming\c#\FootballFinalProject\FootballShared\bin\Debug\FootballShared.pdb
+C:\Users\User\Desktop\Programming\c#\FootballFinalProject\FootballShared\obj\Debug\FootballShared.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Programming\c#\FootballFinalProject\FootballShared\obj\Debug\FootballShared.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Programming\c#\FootballFinalProject\FootballShared\obj\Debug\FootballShared.dll
+C:\Users\User\Desktop\Programming\c#\FootballFinalProject\FootballShared\obj\Debug\FootballShared.pdb
